@@ -52,6 +52,10 @@
    [
     "Test de 30 min",
     "S3 · S7 · S11 · S19 — recalcula los ritmos"
+   ],
+   [
+    "Tests RMR",
+    "Cutdown, Karen y MAF (S8) · Miko's Triangle y Compromised (S9) · Karen (S11) · Compromised (S13)"
    ]
   ],
   "run": [
@@ -61,7 +65,7 @@
    ],
    [
     "Series en fresco",
-    "4:00/km (S7, S9, S12, S14, S20)"
+    "Cutdown S8 · 4:00/km en S9, S12, S14, S20"
    ],
    [
     "Objetivo Madrid",
@@ -106,6 +110,20 @@
    [
     "Ya fuertes",
     "Remo #8 · SkiErg #10 · Lunges #13 AG"
+   ]
+  ],
+  "rmr": [
+   [
+    "Calentamiento de calidad",
+    "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m."
+   ],
+   [
+    "Preparación de tendones (PT)",
+    "Rodillo gemelo y tibial 1'/pierna · isométrico de gemelo contra algo fijo 3×3×5 s al 70–80% (dolor ≤3/10) · elevación de tibial 1×30."
+   ],
+   [
+    "Semana tipo",
+    "Lun descanso (Erg Circles opcional) · ★Mar carrera · Mié fuerza + PT · ★Jue motor en máquinas · Vie fácil o cuestas · ★Sáb clave · Dom Long Aerobic"
    ]
   ]
  },
@@ -303,7 +321,8 @@
      "t": "Ergómetro",
      "main": "Remo 4×500m fuerte (90s) + SkiErg 3×3 min Z4.",
      "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
-     "fc": "Z4"
+     "fc": "Z4",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 30",
@@ -362,7 +381,8 @@
      "main": "SkiErg 5×500m (2 min) + Remo 5×500m (2 min) a ritmo Valencia o mejor. Después: Wall Balls 5×20 @6kg. · R2' entre series",
      "sub": "Wall Balls: es la estación que ahora haces tú solo. Prioridad del bloque.",
      "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
-     "fc": "Z4–Z5"
+     "fc": "Z4–Z5",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 6",
@@ -422,7 +442,8 @@
      "main": "SkiErg 5×500m (2 min) + Remo 5×500m (2 min) a ritmo Valencia o mejor. Después: Wall Balls 4×25 @6kg. · R2' entre series",
      "sub": "Wall Balls: es la estación que ahora haces tú solo. Prioridad del bloque.",
      "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
-     "fc": "Z4–Z5"
+     "fc": "Z4–Z5",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 13",
@@ -481,7 +502,8 @@
      "main": "SkiErg 5×500m (2 min) + Remo 5×500m (2 min) a ritmo Valencia o mejor. Después: Wall Balls 3×30 + 10 @6kg. · R2' entre series",
      "sub": "Wall Balls: es la estación que ahora haces tú solo. Prioridad del bloque.",
      "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
-     "fc": "Z4–Z5"
+     "fc": "Z4–Z5",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 20",
@@ -537,7 +559,8 @@
      "d": "Jue 26",
      "t": "Ergómetro",
      "main": "Remo 20 min Z2 + SkiErg 15 min Z2. Wall Balls 3×15 técnica. · R2' entre series",
-     "fc": "Z2"
+     "fc": "Z2",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 27",
@@ -567,187 +590,206 @@
    "w": 7,
    "m": 2,
    "dates": "30 nov–6 dic",
-   "label": "Base IV — motor + fuerza individual · intervalos · ~38 km",
+   "label": "Base IV — RMR sem 1 · test umbral · ~34 km",
    "days": [
     {
      "d": "Lun 30",
      "t": "Descanso",
-     "main": "Descanso. HRV mañana.",
+     "main": "Descanso. Opcional si la HRV y las piernas están bien: Erg Circles 30–40 min en Z2 (3' SkiErg / 3' Remo / 3' Air Bike).",
      "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
     },
     {
      "d": "Mar 1",
      "t": "Umbral+HYROX",
-     "main": "Umbral en fresco: 5×5 min a ritmo umbral (último test) con 1 min parado. Después, directo a: Wall Balls 4×25 @6kg a diana 3m (cadera explosiva, sin pausa larga).",
-     "sub": "Primero la carrera rápida, luego la estación (Rich Ryan #1)",
-     "fc": "Z4 en carrera",
+     "main": "RMR Threshold: 4×100 m al 95% (60 s) + 2 rondas de 4×400 m a ritmo umbral (último test), 30 s parado entre series y 60 s entre rondas. Después: Wall Balls 3×20 @6kg sin pausa larga.",
+     "sub": "★ Sesión clave. Semana de test: umbral corto y controlado. El 400 es a ritmo umbral, no más rápido.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
+     "fc": "Z4 en las series",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Mié 2",
      "t": "Fuerza",
-     "main": "Fuerza A 75%: sentadilla 4×5, peso muerto 4×4, zancada búlgara 3×8/lado. Farmers 3×100m @2×24kg. · R3' entre series",
-     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada); si no duele, con mochila. CUELLO: arnés 5kg flexión/lateral + 4kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min."
+     "main": "Fuerza RMR: PT + front squat 5×5 hasta un 5 pesado con técnica perfecta (90–120 s) · box jumps 5×5 (bajar andando) · goblet squat talones elevados 4×8 · press banca mancuernas tempo 3/1/0/1 3×8 · dominadas 3×8 · remo con barra 3×12. Farmers 3×100 m @2×24 kg.",
+     "sub": "Talones elevados y profundidad completa: trabaja el vasto medial sin cargar la zona del dolor. Rango sin dolor.",
+     "pre": "Preparación de tendones (PT): rodillo gemelo + tibial 1 min/pierna · isométrico de gemelo empujando contra algo fijo 3×3×5 s (70–80%, dolor ≤3/10) · elevación de tibial 1×30.",
+     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada). CUELLO: arnés 3 kg flexión/lateral + 2 kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min + clamshells 2×15 + wall sit excéntrico 3×30s."
     },
     {
      "d": "Jue 3",
-     "t": "Ergómetro",
-     "main": "SkiErg 5×500m (2 min) + Remo 5×500m (2 min) a ritmo Valencia o mejor. Después: Wall Balls 2×40 + 20 @6kg. · R2' entre series",
-     "sub": "Wall Balls: es la estación que ahora haces tú solo. Prioridad del bloque.",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
-     "fc": "Z4–Z5"
+     "t": "Metabólico",
+     "main": "RMR Aerobic Metcon: 10 min suave en máquinas → 3 AMRAP de 4' (1' descanso): 250 m SkiErg + 10 remos con barra + 5 burpees sobre la barra → 15 min de máximas calorías en Air Bike; cada 20 cal, 10 Wall Balls @6kg.",
+     "sub": "★ Sesión clave. Ritmo sostenible: RPE 8, no 10. Sin carrera para llegar fresco al test del sábado.",
+     "fc": "Z4",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 4",
-     "t": "Eficiencia",
-     "main": "15 min Z2 + 6×800 m @4:05–4:10/km. Rec. 2 min trote. 10 min Z2 suave.",
-     "sub": "Velocidad en fresco: que 4:20 en carrera te cueste menos. Solo si el Aquiles está ≤2/10 y la rigidez matutina ≤10 min. Si no, haz la sesión de técnica (8×300 m).",
-     "fc": "Z4–Z5",
+     "t": "Carrera",
+     "main": "30 min Z2 + 4×20 s progresivos. Nada más: mañana es el test.",
+     "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Sáb 5",
      "t": "Test",
-     "main": "TEST UMBRAL 30 min: tras 15 min Z2, 30 min al máximo sostenible en llano. Tu nuevo ritmo umbral = ritmo medio de los últimos 20 min. Úsalo en todas las sesiones de umbral y tempo hasta el siguiente test. · R5' entre pruebas",
-     "sub": "Si el Aquiles está >2/10 ese día, se pospone a la semana siguiente.",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post.",
-     "flag": "TEST"
+     "main": "TEST UMBRAL 30 min: tras 15 min Z2, 30 min al máximo sostenible en llano. Tu nuevo ritmo umbral = ritmo medio de los últimos 20 min. Úsalo en todas las sesiones de umbral y tempo hasta el siguiente test.",
+     "sub": "★ Sesión clave. Si el Aquiles está >2/10 ese día, se pospone a la semana siguiente.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
+     "flag": "TEST",
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Dom 6",
-     "t": "Carrera",
-     "main": "Rodaje Z2 50 min, muy suave (nasal breathing). Si el Aquiles protesta: bici Z2 60 min. · continuo, sin pausas",
+     "t": "Carrera+Erg",
+     "main": "Long Aerobic (RMR): 40 min de carrera Z2 + AMRAP 20 min en Z2: 3' Air Bike / 3' SkiErg / 3' Remo.",
+     "sub": "Sube motor aeróbico sin sumar impacto al Aquiles. Si el tendón protesta: toda la sesión en máquinas.",
      "fc": "Z2 · <130 bpm",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     }
    ],
-   "nutr": "Proteína 2.2 g/kg. Creatina 5 g. +40 g CHO perientrino en martes y jueves. Electrolitos >45 min.",
-   "rehabNote": "AQUILES: isométricos diarios + heel drops 3×/semana. Si la rigidez matutina sube tras el tempo, recorta el tempo 5 min la semana siguiente. CUELLO: progresión +1 kg cada 2 semanas solo si no hay molestia al día siguiente. VOLUMEN: objetivo ~38 km de carrera esta semana. Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior)."
+   "nutr": "Proteína 2.2 g/kg. Creatina 5 g. +40 g CHO perientrino en martes, jueves y sábado. Electrolitos >45 min.",
+   "rehabNote": "AQUILES: isométricos diarios + heel drops 3×/semana. CUELLO: +1 kg cada 2 semanas solo si no hay molestia al día siguiente (si tu carga real va por detrás, manda la tuya). VOLUMEN: objetivo ~34 km de carrera esta semana (el aeróbico extra va en máquinas). Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior). REGLA 72 h: entre la fuerza de pierna del miércoles y la sesión clave del sábado no se mete nada duro de pierna."
   },
   {
    "w": 8,
    "m": 2,
    "dates": "7–13 dic",
-   "label": "Base V — motor + fuerza individual · ~41 km",
+   "label": "Base V — RMR sem 2 · Cutdown + Karen + MAF · ~40 km",
    "days": [
     {
      "d": "Lun 7",
      "t": "Descanso",
-     "main": "Descanso. HRV mañana.",
+     "main": "Descanso. Opcional si la HRV y las piernas están bien: Erg Circles 30–40 min en Z2 (3' SkiErg / 3' Remo / 3' Air Bike).",
      "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
     },
     {
      "d": "Mar 8",
-     "t": "Umbral+HYROX",
-     "main": "Umbral en fresco: 6×5 min a ritmo umbral (último test) con 1 min parado. Después, directo a: Sled Push 4×12,5m + Sled Pull 4×12,5m peso Open (152/103kg). Sin sled: zancada con saco 20kg 4×20m + remo con KB 4×12. · R2' entre series de carrera · estaciones enlazadas",
-     "sub": "Primero la carrera rápida, luego la estación (Rich Ryan #1)",
-     "fc": "Z4 en carrera",
+     "t": "Test",
+     "main": "◆ CUTDOWN RUN (RMR): 15 min suave + 8×1000 m con 30 s de descanso, cada uno más rápido que el anterior. Guía: empieza a ~4:35 y baja ~5 s por km hasta ~4:00 en el último. 10–15 min suave.",
+     "sub": "★ Sesión clave. Sustituye a las series de 800 m: es tu sesión de velocidad en fresco de esta semana y la marca de referencia. Solo si el Aquiles está ≤2/10 y la rigidez matutina ≤10 min. Si no, haz la sesión de técnica (8×300 m).",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
+     "fc": "Z4 → Z5 al final",
+     "flag": "TEST",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Mié 9",
      "t": "Fuerza",
-     "main": "Fuerza A 78%: sentadilla 4×5, peso muerto 4×4, zancada búlgara 3×8/lado. Farmers 3×100m @2×24kg. · R3' entre series",
-     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada); si no duele, con mochila. CUELLO: arnés 5kg flexión/lateral + 4kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min."
+     "main": "Fuerza RMR General: PT + sentadilla trasera 3×8 (60 s) · goblet squat talones elevados 3×10 · sled pull con cuerda 3×25 m peso HYROX (sin sled: remo con KB pesado 3×12) · remo Kroc 3×12 + toes to bar 3×8–12. Farmers 2×100 m @2×24 kg.",
+     "pre": "Preparación de tendones (PT): rodillo gemelo + tibial 1 min/pierna · isométrico de gemelo empujando contra algo fijo 3×3×5 s (70–80%, dolor ≤3/10) · elevación de tibial 1×30.",
+     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada). CUELLO: arnés 3 kg flexión/lateral + 2 kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min + clamshells 2×15 + wall sit excéntrico 3×30s."
     },
     {
      "d": "Jue 10",
-     "t": "Ergómetro",
-     "main": "SkiErg 5×500m (2 min) + Remo 5×500m (2 min) a ritmo Valencia o mejor. Después: Wall Balls 2×50 @6kg. · R2' entre series",
-     "sub": "Wall Balls: es la estación que ahora haces tú solo. Prioridad del bloque.",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
-     "fc": "Z4–Z5"
+     "t": "Test",
+     "main": "◆ KAREN (RMR): prep goblet squat talones elevados 3×5 tempo 3/3/1/1 + ATG lunge 2×8 → 150 Wall Balls por tiempo @6kg. Después: 20 min Erg Z2 suave.",
+     "sub": "★ Sesión clave. Tu marca de Wall Balls para el bloque. Bloques sugeridos: 25-25-20-20-20-15-15-10. Anota tiempo y bloques.",
+     "fc": "Z4–Z5",
+     "flag": "TEST",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 11",
-     "t": "Eficiencia",
-     "main": "30 min Z2 + 8×300m a ritmo 5k (3:55–4:05) con descanso largo.",
-     "sub": "Técnica de carrera rápida, sin vaciarte",
+     "t": "Carrera",
+     "main": "35 min Z2 + 6×20 s progresivos.",
+     "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Sáb 12",
      "t": "Tempo",
-     "main": "Total 60 min: 15 Z2 + 28 min tempo a ritmo umbral +5 s/km + Z2 hasta completar. · continuo, sin pausas",
+     "main": "Total 60 min: 15 Z2 + 28 min tempo a ritmo umbral +5 s/km + Z2 hasta completar.",
+     "sub": "★ Sesión clave.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
      "fc": "Z4 en el tempo",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Dom 13",
-     "t": "Carrera",
-     "main": "Rodaje Z2 55 min, muy suave (nasal breathing). Si el Aquiles protesta: bici Z2 60 min. · continuo, sin pausas",
-     "fc": "Z2 · <130 bpm",
+     "t": "Test",
+     "main": "◆ MAF 8 km (RMR): 15 min suave + 8 km a FC ≤131 (180 − edad) + 10 min suave. Anota el ritmo medio y la potencia media.",
+     "sub": "Control aeróbico: si el ritmo a 131 ppm mejora en el bloque, el motor está subiendo.",
+     "fc": "Z2 alta · ≤131",
+     "flag": "TEST",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     }
    ],
-   "nutr": "Proteína 2.2 g/kg. Creatina 5 g. +40 g CHO perientrino en martes y jueves. Electrolitos >45 min.",
-   "rehabNote": "AQUILES: isométricos diarios + heel drops 3×/semana. Si la rigidez matutina sube tras el tempo, recorta el tempo 5 min la semana siguiente. CUELLO: progresión +1 kg cada 2 semanas solo si no hay molestia al día siguiente. VOLUMEN: objetivo ~41 km de carrera esta semana. Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior)."
+   "nutr": "Proteína 2.2 g/kg. Creatina 5 g. +40 g CHO perientrino en martes, jueves y sábado. Electrolitos >45 min.",
+   "rehabNote": "AQUILES: isométricos diarios + heel drops 3×/semana. CUELLO: +1 kg cada 2 semanas solo si no hay molestia al día siguiente (si tu carga real va por detrás, manda la tuya). VOLUMEN: objetivo ~40 km de carrera esta semana (el aeróbico extra va en máquinas). Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior). REGLA 72 h: entre la fuerza de pierna del miércoles y la sesión clave del sábado no se mete nada duro de pierna."
   },
   {
    "w": 9,
    "m": 2,
    "dates": "14–20 dic",
-   "label": "Base VI — motor + fuerza individual · intervalos · ~44 km",
+   "label": "Base VI — RMR sem 3 · intervalos · Miko's + Compromised · ~40 km",
    "days": [
     {
      "d": "Lun 14",
      "t": "Descanso",
-     "main": "Descanso. HRV mañana.",
+     "main": "Descanso. Opcional si la HRV y las piernas están bien: Erg Circles 30–40 min en Z2 (3' SkiErg / 3' Remo / 3' Air Bike).",
      "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
     },
     {
      "d": "Mar 15",
-     "t": "Umbral+HYROX",
-     "main": "Umbral en fresco: 6×5 min a ritmo umbral (último test) con 1 min parado. Después, directo a: Farmers 2×100m @2×24kg + Sandbag Lunges 2×50m @20kg. · R2' entre series de carrera · estaciones enlazadas",
-     "sub": "Primero la carrera rápida, luego la estación (Rich Ryan #1)",
-     "fc": "Z4 en carrera",
+     "t": "Eficiencia",
+     "main": "15 min Z2 + 6×800 m @4:00–4:05/km. Rec. 90 s trote. 10 min Z2 suave.",
+     "sub": "★ Sesión clave. Velocidad en fresco: que 4:20 en carrera te cueste menos. Solo si el Aquiles está ≤2/10 y la rigidez matutina ≤10 min. Si no, haz la sesión de técnica (8×300 m).",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
+     "fc": "Z4–Z5",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Mié 16",
      "t": "Fuerza",
-     "main": "Fuerza A 80%: sentadilla 4×5, peso muerto 4×4, zancada búlgara 3×8/lado. Farmers 3×100m @2×24kg. · R3' entre series",
-     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada); si no duele, con mochila. CUELLO: arnés 6kg flexión/lateral + 4kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min."
+     "main": "Fuerza RMR: PT + calentamiento 3 rondas (5 front squat talones elevados + 5 RDL a una pierna/lado + 5 split squat/lado) · Peterson step-up 2×20 · búlgara tempo 4/0/1/0 3×5 · peso muerto 4×4 @80% · dominadas 3×máx · paseo con disco sobre la cabeza 2×50 m · Wall Ball sentado 3×15. Core 3 rondas: 10 gorilla plank pull-through + 15 V-ups.",
+     "sub": "Peterson step-up: rodilla por delante del pie, sube con el vasto medial. Si duele la zona distal, reduce altura.",
+     "pre": "Preparación de tendones (PT): rodillo gemelo + tibial 1 min/pierna · isométrico de gemelo empujando contra algo fijo 3×3×5 s (70–80%, dolor ≤3/10) · elevación de tibial 1×30.",
+     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada). CUELLO: arnés 4 kg flexión/lateral + 3 kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min + clamshells 2×15 + wall sit excéntrico 3×30s."
     },
     {
      "d": "Jue 17",
-     "t": "Ergómetro",
-     "main": "SkiErg 5×500m (2 min) + Remo 5×500m (2 min) a ritmo Valencia o mejor. Después: Wall Balls 100 por tiempo (registrar) @6kg. · R2' entre series",
-     "sub": "Wall Balls: es la estación que ahora haces tú solo. Prioridad del bloque.",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
-     "fc": "Z4–Z5"
+     "t": "Test",
+     "main": "◆ MIKO'S TRIANGLE (RMR): EMOM 40 min (10 ciclos): min 1 SkiErg cal · min 2 Remo cal · min 3 Air Bike cal · min 4 descanso. Elige un objetivo de calorías exigente pero repetible y mantenlo los 10 ciclos. Después: Wall Balls 3×25 @6kg técnica.",
+     "sub": "★ Sesión clave. Puntuación = calorías totales. Mide justo lo que buscas: ritmo fijo sin caer. Sin carrera para llegar al sábado.",
+     "fc": "Z3–Z4",
+     "flag": "TEST",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 18",
-     "t": "Eficiencia",
-     "main": "15 min Z2 + 6×800 m @4:00–4:05/km. Rec. 90 s trote. 10 min Z2 suave.",
-     "sub": "Velocidad en fresco: que 4:20 en carrera te cueste menos. Solo si el Aquiles está ≤2/10 y la rigidez matutina ≤10 min. Si no, haz la sesión de técnica (8×300 m).",
-     "fc": "Z4–Z5",
+     "t": "Cuesta",
+     "main": "Hill sprints (RMR #5): 15 min Z2 + 6×10 s en cuesta fuerte (vuelta andando, recuperación completa) + 15 min Z2.",
+     "sub": "Potencia neuromuscular con poco impacto. Cuesta corta y empinada; si el Aquiles molesta, solo Z2.",
+     "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Sáb 19",
-     "t": "Tempo",
-     "main": "Total 60 min: 15 Z2 + 30 min tempo a ritmo umbral +5 s/km + Z2 hasta completar. · continuo, sin pausas",
-     "fc": "Z4 en el tempo",
+     "t": "Test",
+     "main": "◆ COMPROMISED RUNNING (RMR): calentamiento 4 rondas de 1' Remo / 1' Air Bike / 1' carrera → AMRAP: 1 km + 37 m sled push · 1 km + 50 m BBJ · 1 km + 50 m lunges con saco 20 kg. Para a los 45 min o cuando un km salga 10 s/km más lento que tu objetivo (4:25 → corte en 4:35).",
+     "sub": "★ Sesión clave. Mejor en el gimnasio con sled. Sin sled: 15 thrusters con saco 20 kg en lugar del push y remo con KB pesado 2×12 en lugar del pull. Puntuación: km completados a ritmo. Gel en el min 20.",
+     "fc": "Z4",
+     "flag": "TEST",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Dom 20",
-     "t": "Carrera",
-     "main": "Rodaje Z2 60 min, muy suave (nasal breathing). Si el Aquiles protesta: bici Z2 60 min. · continuo, sin pausas",
+     "t": "Carrera+Erg",
+     "main": "Long Aerobic (RMR): 45 min de carrera Z2 + AMRAP 25 min en Z2: 3' Air Bike / 3' SkiErg / 3' Remo.",
+     "sub": "Sube motor aeróbico sin sumar impacto al Aquiles. Si el tendón protesta: toda la sesión en máquinas.",
      "fc": "Z2 · <130 bpm",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     }
    ],
-   "nutr": "Proteína 2.2 g/kg. Creatina 5 g. +40 g CHO perientrino en martes y jueves. Electrolitos >45 min.",
-   "rehabNote": "AQUILES: isométricos diarios + heel drops 3×/semana. Si la rigidez matutina sube tras el tempo, recorta el tempo 5 min la semana siguiente. CUELLO: progresión +1 kg cada 2 semanas solo si no hay molestia al día siguiente. VOLUMEN: objetivo ~44 km de carrera esta semana. Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior)."
+   "nutr": "Proteína 2.2 g/kg. Creatina 5 g. +40 g CHO perientrino en martes, jueves y sábado. Electrolitos >45 min.",
+   "rehabNote": "AQUILES: isométricos diarios + heel drops 3×/semana. CUELLO: +1 kg cada 2 semanas solo si no hay molestia al día siguiente (si tu carga real va por detrás, manda la tuya). VOLUMEN: objetivo ~40 km de carrera esta semana (el aeróbico extra va en máquinas). Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior). REGLA 72 h: entre la fuerza de pierna del miércoles y la sesión clave del sábado no se mete nada duro de pierna."
   },
   {
    "w": 10,
    "m": 2,
    "dates": "21–27 dic",
-   "label": "Navidad — base mantenida · ~40 km",
+   "label": "Navidad — RMR sem 4 adaptada · ~34 km",
    "days": [
     {
      "d": "Lun 21",
@@ -758,22 +800,27 @@
     {
      "d": "Mar 22",
      "t": "Umbral+HYROX",
-     "main": "Umbral 5×5 min a ritmo umbral (último test) + Wall Balls 3×30 @6kg. · R2' entre series de carrera · estaciones enlazadas",
+     "main": "Umbral 5×5 min a ritmo umbral (último test), 1 min parado + Wall Balls 3×30 @6kg.",
+     "sub": "★ Sesión clave.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
      "fc": "Z4",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Mié 23",
      "t": "Fuerza",
-     "main": "Fuerza A 75%: sentadilla 4×4, peso muerto 4×3. Farmers 3×100m. · R3' entre series",
-     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada); si no duele, con mochila. CUELLO: arnés 6kg flexión/lateral + 4kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min."
+     "main": "Fuerza RMR: PT + saltos horizontales 3×3 + drop lunge jump 3×3 · front squat tempo 4/0/1/1 3×5 (profundidad completa) · peso muerto 5×3 hasta un 3 pesado · Peterson step-up con carga 3×8. Core 3 rondas: saco 30 s + knees-to-elbow 15 + inclinaciones laterales 8.",
+     "pre": "Preparación de tendones (PT): rodillo gemelo + tibial 1 min/pierna · isométrico de gemelo empujando contra algo fijo 3×3×5 s (70–80%, dolor ≤3/10) · elevación de tibial 1×30.",
+     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada). CUELLO: arnés 4 kg flexión/lateral + 3 kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min + clamshells 2×15 + wall sit excéntrico 3×30s."
     },
     {
      "d": "Jue 24",
-     "t": "Carrera",
-     "main": "Nochebuena: 40 min Z2 por la mañana. · continuo, sin pausas",
-     "fc": "Z2",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+     "t": "Ergómetro",
+     "main": "Nochebuena · RMR Aerobic: 7' Air Bike Z2 → 900 m SkiErg a ritmo 5k → 7' bici (+10 W) → 900 m Remo a ritmo 5k → 7' bici (+10 W) → 750 m SkiErg a ritmo 3k → 750 m Remo a ritmo 3k → 7' bici suave.",
+     "sub": "Eficiencia en máquinas dentro de un rodaje Z2. 45 min y a cenar.",
+     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "fc": "Z2 con picos Z4",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 25",
@@ -783,27 +830,30 @@
     },
     {
      "d": "Sáb 26",
-     "t": "Tempo",
-     "main": "60 min: 15 Z2 + 25 tempo a ritmo umbral +5 s/km + Z2. · continuo, sin pausas",
+     "t": "Umbral Híbrido",
+     "main": "RMR E6MOM: 75 Wall Balls @6kg → directo a E6MOM 36 min (6 rondas): 0–5' Air Bike a umbral + 5–6' 200 m carrera / 18 Wall Balls (alternando). 5 min descanso → 4×1:30 BBJ, 1 min descanso.",
+     "sub": "★ Sesión clave. Umbral con fatiga de estación: lo que pasa en Bilbao entre el run 5 y el 8.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
      "fc": "Z4",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Dom 27",
-     "t": "Ergómetro",
-     "main": "SkiErg 20 min Z2 + Remo 20 min Z2 + Bici 20 min Z2. · continuo, sin pausas",
-     "pre": "PRE-SkiErg: dead bug 3×8 + hollow 3×20s",
-     "fc": "Z2"
+     "t": "Carrera+Erg",
+     "main": "Long Aerobic (RMR): 40 min de carrera Z2 + AMRAP 20 min en Z2: 3' Air Bike / 3' SkiErg / 3' Remo.",
+     "sub": "Sube motor aeróbico sin sumar impacto al Aquiles. Si el tendón protesta: toda la sesión en máquinas.",
+     "fc": "Z2",
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     }
    ],
-   "nutr": "Comidas navideñas sin culpa; mantén proteína alta y no metas déficit. Alcohol mínimo los días previos a tempo.",
-   "rehabNote": "AQUILES: isométricos también el 24 y el 25. Son 4 minutos. VOLUMEN: objetivo ~40 km de carrera esta semana. Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior)."
+   "nutr": "Comidas navideñas sin culpa; mantén proteína alta y no metas déficit. Alcohol mínimo los días previos a sesión clave (y nada de cerveza).",
+   "rehabNote": "AQUILES: isométricos también el 24 y el 25. Son 4 minutos. VOLUMEN: objetivo ~34 km de carrera esta semana (el aeróbico extra va en máquinas). Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior). REGLA 72 h: entre la fuerza de pierna del miércoles y la sesión clave del sábado no se mete nada duro de pierna."
   },
   {
    "w": 11,
    "m": 2,
    "dates": "28 dic–3 ene",
-   "label": "Tests + descarga · ~35 km",
+   "label": "Tests + descarga — RMR sem 5–6 · ~30 km",
    "days": [
     {
      "d": "Lun 28",
@@ -814,24 +864,27 @@
     {
      "d": "Mar 29",
      "t": "Test",
-     "main": "Tests ergómetros: SkiErg 1000m + Remo 1000m (distancia HYROX) a máximo, 10 min entre ellos. · R5' entre pruebas",
-     "sub": "Referencia: sep SkiErg 500m 1:27 · Remo 500m 1:35",
-     "flag": "TEST"
+     "main": "Tests ergómetros: SkiErg 1000 m + Remo 1000 m (distancia HYROX) a máximo, 10 min entre ellos.",
+     "sub": "Referencia: sep SkiErg 500 m 1:27 · Remo 500 m 1:35",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m. · PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "flag": "TEST",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Mié 30",
      "t": "Carrera",
-     "main": "30 min Z2. · continuo, sin pausas",
+     "main": "30 min Z2.",
      "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Jue 31",
      "t": "Test",
-     "main": "TEST UMBRAL 30 min: tras 15 min Z2, 30 min al máximo sostenible en llano. Tu nuevo ritmo umbral = ritmo medio de los últimos 20 min. Úsalo en todas las sesiones de umbral y tempo hasta el siguiente test. · R5' entre pruebas",
-     "sub": "Si el Aquiles está >2/10 ese día, se pospone a la semana siguiente.",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post.",
-     "flag": "TEST"
+     "main": "TEST UMBRAL 30 min: tras 15 min Z2, 30 min al máximo sostenible en llano. Tu nuevo ritmo umbral = ritmo medio de los últimos 20 min. Úsalo en todas las sesiones de umbral y tempo hasta el siguiente test.",
+     "sub": "★ Sesión clave. Si el Aquiles está >2/10 ese día, se pospone a la semana siguiente.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
+     "flag": "TEST",
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Vie 1",
@@ -842,209 +895,221 @@
     {
      "d": "Sáb 2",
      "t": "Test",
-     "main": "Wall Balls 100 @6kg por tiempo + Farmers 200m @2×24kg por tiempo. · R5' entre pruebas",
-     "sub": "Comparar con el 100 WB de la semana 9",
-     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada); si no duele, con mochila. CUELLO: arnés 6kg flexión/lateral + 5kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min.",
-     "flag": "TEST"
+     "main": "◆ KAREN (retest): 150 Wall Balls @6kg por tiempo + Farmers 200 m @2×24 kg por tiempo.",
+     "sub": "★ Sesión clave. Compara con la Karen de la semana 8: tiempo total y tamaño de los bloques.",
+     "flag": "TEST",
+     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada). CUELLO: arnés 5 kg flexión/lateral + 4 kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min + clamshells 2×15 + wall sit excéntrico 3×30s."
     },
     {
      "d": "Dom 3",
-     "t": "Bici Z2",
-     "main": "Bici Z2 50 min leyendo. · continuo, sin pausas",
+     "t": "Ergómetro",
+     "main": "Erg Circles (RMR): 40–60 min AMRAP en Z2: 3' SkiErg / 3' Remo / 3' Air Bike.",
      "fc": "Z2",
-     "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     }
    ],
    "nutr": "Normal. Los tests en fresco: CHO la noche anterior.",
-   "rehabNote": "Con los tests se recalibran ritmos de estaciones para el bloque específico. VOLUMEN: objetivo ~35 km de carrera esta semana. Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior)."
+   "rehabNote": "Con los tests se recalibran ritmos de estaciones y el ritmo umbral para el bloque específico. VOLUMEN: objetivo ~30 km de carrera esta semana (el aeróbico extra va en máquinas). Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior). REGLA 72 h: entre la fuerza de pierna del miércoles y la sesión clave del sábado no se mete nada duro de pierna."
   },
   {
    "w": 12,
    "m": 3,
    "dates": "4–10 ene",
-   "label": "Específico individual I · intervalos · ~42 km",
+   "label": "Específico individual I — RMR sem 7 · intervalos · ~40 km",
    "days": [
     {
      "d": "Lun 4",
      "t": "Descanso",
-     "main": "Descanso. HRV mañana.",
+     "main": "Descanso. Opcional si la HRV y las piernas están bien: Erg Circles 30–40 min en Z2 (3' SkiErg / 3' Remo / 3' Air Bike).",
      "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
     },
     {
      "d": "Mar 5",
      "t": "Eficiencia",
-     "main": "15 min Z2 + 5×1000 m @4:00–4:05/km. Rec. 2 min trote. Después, directo a: SkiErg 500 + BBJ 40m + Wall Balls 30 al 90%.",
-     "sub": "Esta semana los intervalos sustituyen al umbral del martes. Solo si el Aquiles está ≤2/10 y la rigidez matutina ≤10 min. Si no, haz la sesión de técnica (8×300 m).",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "main": "15 min Z2 + 5×1000 m @4:00–4:05/km. Rec. 2 min trote. Después, directo a: SkiErg 500 + BBJ 40 m + Wall Balls 30 al 90%.",
+     "sub": "★ Sesión clave. Esta semana los intervalos sustituyen al umbral del martes. Solo si el Aquiles está ≤2/10 y la rigidez matutina ≤10 min. Si no, haz la sesión de técnica (8×300 m).",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m. · PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
      "fc": "Z4–Z5",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Mié 6",
      "t": "Fuerza",
-     "main": "Fuerza mantenimiento 75%: sentadilla 3×4, peso muerto 3×3. Farmers 200m + Sandbag Lunges 100m a ritmo carrera. · R3' entre series",
-     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada); si no duele, con mochila. CUELLO: arnés 6kg flexión/lateral + 5kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min."
+     "main": "Fuerza mantenimiento + potencia: PT + saltos horizontales 3×3 + drop lunge jump 3×3 · front squat tempo 4/0/1/1 3×5 · peso muerto 3×3 @75–80%. Farmers 200 m + Sandbag Lunges 100 m a ritmo carrera.",
+     "pre": "Preparación de tendones (PT): rodillo gemelo + tibial 1 min/pierna · isométrico de gemelo empujando contra algo fijo 3×3×5 s (70–80%, dolor ≤3/10) · elevación de tibial 1×30.",
+     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada). CUELLO: arnés 5 kg flexión/lateral + 4 kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min + clamshells 2×15 + wall sit excéntrico 3×30s."
     },
     {
      "d": "Jue 7",
+     "t": "Carrera+Erg",
+     "main": "RMR Umbral aeróbico (LT1 · Z3): 15 min suave → Bloque 1: 22' Air Bike/bici + 7' carrera + 7' Air Bike, todo en Z3 → 3' muy suave → Bloque 2: 15' bici + 7' carrera en Z3 → 10' suave. Final: Wall Balls 2×25 @6kg.",
+     "sub": "★ Sesión clave. Mucho tiempo en Z3 con poca carrera: motor sin castigar el tendón.",
+     "fc": "Z3 · 130–145",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
+    },
+    {
+     "d": "Vie 8",
+     "t": "Cuesta",
+     "main": "Hill sprints (RMR #5): 15 min Z2 + 8×10 s en cuesta fuerte (vuelta andando) + 15 min Z2.",
+     "fc": "Z2",
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+    },
+    {
+     "d": "Sáb 9",
      "t": "Comp. Running",
-     "main": "Compromised running 3 rondas: 1 km @4:30 + (Wall Balls 30 / SkiErg 500 / Remo 500 / Lunges 50m), rotando. 90s entre rondas. · sin descanso dentro del bloque · R3' entre bloques",
-     "sub": "Objetivo: que el km siguiente no pase de 4:40",
+     "main": "Compromised running 3 rondas: 1 km @4:30 + (Wall Balls 30 / SkiErg 500 / Remo 500 / Lunges 50 m), rotando. 90 s entre rondas. Gel en el min 20.",
+     "sub": "★ Sesión clave. Objetivo: que el km siguiente no pase de 4:40.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
      "fc": "Z4–Z5",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
-     "d": "Vie 8",
-     "t": "Bici Z2",
-     "main": "Bici Z2 45 min leyendo. · continuo, sin pausas",
-     "fc": "Z2",
-     "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
-    },
-    {
-     "d": "Sáb 9",
-     "t": "Tempo",
-     "main": "Total 65 min: 15 Z2 + 30 tempo a ritmo umbral +5 s/km + Z2. Termina con Wall Balls 50 @6kg. · continuo, sin pausas",
-     "fc": "Z4",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
-    },
-    {
      "d": "Dom 10",
-     "t": "Carrera",
-     "main": "40 min Z2 suave. · continuo, sin pausas",
+     "t": "Carrera+Erg",
+     "main": "Long Aerobic (RMR): 50 min de carrera Z2 + AMRAP 20 min en Z2: 3' Air Bike / 3' SkiErg / 3' Remo.",
+     "sub": "Sube motor aeróbico sin sumar impacto al Aquiles. Si el tendón protesta: toda la sesión en máquinas.",
      "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     }
    ],
-   "nutr": "+50 g CHO perientrino en sesiones duras. Bicarbonato solo en el simulacro. Practica el gel en cada sesión larga.",
-   "rehabNote": "AQUILES: con más carrera de calidad, el isométrico pre-carrera es obligatorio. Heel drops solo 2×/semana en este bloque. CUELLO: mantener cargas, no subir. VOLUMEN: objetivo ~42 km de carrera esta semana. Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior)."
+   "nutr": "+50 g CHO perientrino en sesiones duras. Bicarbonato solo en el simulacro. Practica el gel (min 20 y 40) en cada sesión larga o compromised.",
+   "rehabNote": "AQUILES: con más carrera de calidad, el isométrico pre-carrera es obligatorio. Heel drops 2×/semana en este bloque. CUELLO: mantener cargas. VOLUMEN: objetivo ~40 km de carrera esta semana (el aeróbico extra va en máquinas). Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior). REGLA 72 h: entre la fuerza de pierna del miércoles y la sesión clave del sábado no se mete nada duro de pierna."
   },
   {
    "w": 13,
    "m": 3,
    "dates": "11–17 ene",
-   "label": "Específico individual II · ~44 km",
+   "label": "Específico individual II — RMR sem 8 · E6MOM + Compromised (retest) · ~42 km",
    "days": [
     {
      "d": "Lun 11",
      "t": "Descanso",
-     "main": "Descanso. HRV mañana.",
+     "main": "Descanso. Opcional si la HRV y las piernas están bien: Erg Circles 30–40 min en Z2 (3' SkiErg / 3' Remo / 3' Air Bike).",
      "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
     },
     {
      "d": "Mar 12",
      "t": "Umbral+HYROX",
-     "main": "Umbral 5×5 min a ritmo umbral (último test) (1 min parado). Directo a: SkiErg 1000 + BBJ 80m + Remo 1000 al 90%. · R2' entre series de carrera · estaciones enlazadas",
-     "sub": "Regla Valencia: en tus estaciones fuertes, 90%. Lo que guardas lo cobras en carrera.",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "main": "Umbral 5×5 min a ritmo umbral (último test), 1 min parado. Directo a: SkiErg 1000 + BBJ 80 m + Remo 1000 al 90%.",
+     "sub": "★ Sesión clave. Regla Valencia: en tus estaciones fuertes, 90%. Lo que guardas lo cobras en carrera.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m. · PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
      "fc": "Z4",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Mié 13",
      "t": "Fuerza",
-     "main": "Fuerza mantenimiento 75%: sentadilla 3×4, peso muerto 3×3. Farmers 200m + Sandbag Lunges 100m a ritmo carrera. · R3' entre series",
-     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada); si no duele, con mochila. CUELLO: arnés 6kg flexión/lateral + 5kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min."
+     "main": "Fuerza mantenimiento + sled (gimnasio): PT + front squat 3×4 · peso muerto 3×3 @75% · Sled Push 4×12,5 m + Sled Pull 4×12,5 m peso Open (152/103 kg) · Farmers 200 m.",
+     "sub": "Sin sled: 15 thrusters con saco 20 kg en lugar del push y remo con KB pesado 2×12 en lugar del pull.",
+     "pre": "Preparación de tendones (PT): rodillo gemelo + tibial 1 min/pierna · isométrico de gemelo empujando contra algo fijo 3×3×5 s (70–80%, dolor ≤3/10) · elevación de tibial 1×30.",
+     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada). CUELLO: arnés 5 kg flexión/lateral + 4 kg extensión (tope del bloque), 3×12. CUAD: rodillo vasto lateral 2 min + clamshells 2×15 + wall sit excéntrico 3×30s."
     },
     {
      "d": "Jue 14",
-     "t": "Comp. Running",
-     "main": "Compromised running 4 rondas: 1 km @4:30 + (Wall Balls 30 / SkiErg 500 / Remo 500 / Lunges 50m), rotando. 90s entre rondas. · sin descanso dentro del bloque · R3' entre bloques",
-     "sub": "Objetivo: que el km siguiente no pase de 4:40",
-     "fc": "Z4–Z5",
+     "t": "Umbral Híbrido",
+     "main": "RMR E6MOM completo: 75 Wall Balls @6kg → directo a E6MOM 42 min (7 rondas): 0–5' Air Bike a umbral + 5–6' 200–250 m carrera / 18 Wall Balls (alternando). 5–7 min descanso → 4×1:30 BBJ, 1 min descanso. 15 min Z2.",
+     "sub": "★ Sesión clave. Sesión clave RMR: umbral sostenido entre estaciones. Wall Balls sin romper el ritmo.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
+     "fc": "Z4",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Vie 15",
      "t": "Bici Z2",
-     "main": "Bici Z2 45 min leyendo. · continuo, sin pausas",
+     "main": "Bici Z2 45 min leyendo.",
      "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
     },
     {
      "d": "Sáb 16",
-     "t": "Cluster HYROX",
-     "main": "Medio simulacro a ritmo carrera: 4×(1 km @4:30 + estación) → SkiErg 1000 · Sled Push · Sled Pull · BBJ 80m. Gel en el min 20. · R3' entre rondas",
-     "sub": "Ensayo de nutrición y pacing",
+     "t": "Test",
+     "main": "◆ COMPROMISED RUNNING (retest): igual que en la semana 9. Para a los 45 min o cuando un km salga 10 s/km más lento que tu objetivo. Gel en el min 20.",
+     "sub": "★ Sesión clave. Compara km completados y ritmo con la semana 9. Sin sled: 15 thrusters con saco 20 kg en lugar del push y remo con KB pesado 2×12 en lugar del pull.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
      "fc": "Z4",
+     "flag": "TEST",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Dom 17",
-     "t": "Carrera",
-     "main": "40 min Z2 suave. · continuo, sin pausas",
+     "t": "Carrera+Erg",
+     "main": "Long Aerobic (RMR): 55 min de carrera Z2 + AMRAP 25 min en Z2: 3' Air Bike / 3' SkiErg / 3' Remo.",
+     "sub": "Sube motor aeróbico sin sumar impacto al Aquiles. Si el tendón protesta: toda la sesión en máquinas.",
      "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     }
    ],
-   "nutr": "+50 g CHO perientrino en sesiones duras. Bicarbonato solo en el simulacro. Practica el gel en cada sesión larga.",
-   "rehabNote": "AQUILES: con más carrera de calidad, el isométrico pre-carrera es obligatorio. Heel drops solo 2×/semana en este bloque. CUELLO: mantener cargas, no subir. VOLUMEN: objetivo ~44 km de carrera esta semana. Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior)."
+   "nutr": "+50 g CHO perientrino en sesiones duras. Bicarbonato solo en el simulacro. Practica el gel (min 20 y 40) en cada sesión larga o compromised.",
+   "rehabNote": "AQUILES: con más carrera de calidad, el isométrico pre-carrera es obligatorio. Heel drops 2×/semana en este bloque. CUELLO: mantener cargas. VOLUMEN: objetivo ~42 km de carrera esta semana (el aeróbico extra va en máquinas). Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior). REGLA 72 h: entre la fuerza de pierna del miércoles y la sesión clave del sábado no se mete nada duro de pierna."
   },
   {
    "w": 14,
    "m": 3,
    "dates": "18–24 ene",
-   "label": "Específico individual III · intervalos · ~45 km",
+   "label": "Específico individual III — pico · RMR sem 9 · intervalos + simulacro · ~42 km",
    "days": [
     {
      "d": "Lun 18",
      "t": "Descanso",
-     "main": "Descanso. HRV mañana.",
+     "main": "Descanso. Opcional si la HRV y las piernas están bien: Erg Circles 30–40 min en Z2 (3' SkiErg / 3' Remo / 3' Air Bike).",
      "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
     },
     {
      "d": "Mar 19",
      "t": "Eficiencia",
-     "main": "15 min Z2 + 5×1000 m @3:58–4:03/km. Rec. 90 s trote. Después, directo a: SkiErg 500 + BBJ 40m + Wall Balls 30 al 90%.",
-     "sub": "Esta semana los intervalos sustituyen al umbral del martes. Solo si el Aquiles está ≤2/10 y la rigidez matutina ≤10 min. Si no, haz la sesión de técnica (8×300 m).",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "main": "15 min Z2 + 5×1000 m @3:58–4:03/km. Rec. 90 s trote. Después, directo a: SkiErg 500 + BBJ 40 m + Wall Balls 30 al 90%.",
+     "sub": "★ Sesión clave. Esta semana los intervalos sustituyen al umbral del martes. Solo si el Aquiles está ≤2/10 y la rigidez matutina ≤10 min. Si no, haz la sesión de técnica (8×300 m).",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m. · PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
      "fc": "Z4–Z5",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Mié 20",
      "t": "Fuerza",
-     "main": "Fuerza mantenimiento 75%: sentadilla 3×4, peso muerto 3×3. Farmers 200m + Sandbag Lunges 100m a ritmo carrera. · R3' entre series",
-     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada); si no duele, con mochila. CUELLO: arnés 6kg flexión/lateral + 5kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min."
+     "main": "Fuerza mantenimiento: PT + front squat 3×4 · peso muerto 3×3 @75% · saltos horizontales 3×3. Farmers 200 m + Sandbag Lunges 100 m a ritmo carrera.",
+     "pre": "Preparación de tendones (PT): rodillo gemelo + tibial 1 min/pierna · isométrico de gemelo empujando contra algo fijo 3×3×5 s (70–80%, dolor ≤3/10) · elevación de tibial 1×30.",
+     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada). CUELLO: arnés 5 kg flexión/lateral + 4 kg extensión (tope del bloque), 3×12. CUAD: rodillo vasto lateral 2 min + clamshells 2×15 + wall sit excéntrico 3×30s."
     },
     {
      "d": "Jue 21",
-     "t": "Comp. Running",
-     "main": "Compromised running 4 rondas: 1 km @4:30 + (Wall Balls 30 / SkiErg 500 / Remo 500 / Lunges 50m), rotando. 90s entre rondas. · sin descanso dentro del bloque · R3' entre bloques",
-     "sub": "Objetivo: que el km siguiente no pase de 4:40",
-     "fc": "Z4–Z5",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+     "t": "Ergómetro",
+     "main": "RMR Long Engine (sin carrera): 30 min Z2 en máquinas → 5×200 m SkiErg a ritmo 2k + 5×200 m Remo a ritmo 2k (60 s suaves entre series) → Air Bike 3 rondas de 30 s / 20 s / 10 s al 98% con 10 s de descanso, 3 min entre rondas.",
+     "sub": "★ Sesión clave. Motor y potencia sin cargar piernas: el sábado es el simulacro.",
+     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "fc": "Z2 + picos Z5",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 22",
-     "t": "Bici Z2",
-     "main": "Bici Z2 45 min leyendo. · continuo, sin pausas",
-     "fc": "Z2",
+     "t": "Descanso",
+     "main": "Descanso o 20 min Z2 muy suave + movilidad. Prepara material y nutrición del simulacro.",
      "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
     },
     {
      "d": "Sáb 23",
      "t": "Cluster HYROX",
-     "main": "SIMULACRO COMPLETO individual: 8 km + 8 estaciones peso Open. Estaciones al 90%, carrera constante. Gel min 20 y min 40. · R3' entre rondas",
-     "sub": "Protocolo real: bicarbonato + gel + electrolitos",
+     "main": "SIMULACRO COMPLETO individual: 8 km + 8 estaciones peso Open. Estaciones al 90%, carrera constante. Gel min 20 y min 40.",
+     "sub": "★ Sesión clave. Protocolo real: bicarbonato + gel + electrolitos. Calentamiento = el de calidad.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
      "fc": "Z4 · techo 165",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Dom 24",
      "t": "Carrera",
-     "main": "40 min Z2 suave. · continuo, sin pausas",
+     "main": "Reduced Volume Aerobic (RMR): 40 min Z2 suave.",
      "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     }
    ],
-   "nutr": "+50 g CHO perientrino en sesiones duras. Bicarbonato solo en el simulacro. Practica el gel en cada sesión larga.",
-   "rehabNote": "AQUILES: con más carrera de calidad, el isométrico pre-carrera es obligatorio. Heel drops solo 2×/semana en este bloque. CUELLO: mantener cargas, no subir. VOLUMEN: objetivo ~45 km de carrera esta semana. Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior)."
+   "nutr": "+50 g CHO perientrino en sesiones duras. Bicarbonato solo en el simulacro. Practica el gel (min 20 y 40) en cada sesión larga o compromised.",
+   "rehabNote": "AQUILES: con más carrera de calidad, el isométrico pre-carrera es obligatorio. Heel drops 2×/semana en este bloque. CUELLO: mantener cargas. VOLUMEN: objetivo ~42 km de carrera esta semana (el aeróbico extra va en máquinas). Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior). REGLA 72 h: entre la fuerza de pierna del miércoles y la sesión clave del sábado no se mete nada duro de pierna."
   },
   {
    "w": 15,
    "m": 3,
    "dates": "25–31 ene",
-   "label": "Específico individual IV · ~40 km",
+   "label": "Descarga I — RMR sem 10 · ~32 km",
    "days": [
     {
      "d": "Lun 25",
@@ -1055,57 +1120,60 @@
     {
      "d": "Mar 26",
      "t": "Umbral+HYROX",
-     "main": "Umbral 5×5 min a ritmo umbral (último test) (1 min parado). Directo a: SkiErg 1000 + BBJ 80m + Remo 1000 al 90%. · R2' entre series de carrera · estaciones enlazadas",
-     "sub": "Regla Valencia: en tus estaciones fuertes, 90%. Lo que guardas lo cobras en carrera.",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "main": "Umbral 4×5 min a ritmo umbral (último test), 1 min parado. Directo a: SkiErg 1000 + BBJ 80 m + Remo 1000 al 90%.",
+     "sub": "★ Sesión clave. Menos volumen, misma intensidad.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m. · PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
      "fc": "Z4",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Mié 27",
      "t": "Fuerza",
-     "main": "Fuerza mantenimiento 75%: sentadilla 3×4, peso muerto 3×3. Farmers 200m + Sandbag Lunges 100m a ritmo carrera. · R3' entre series",
-     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada); si no duele, con mochila. CUELLO: arnés 6kg flexión/lateral + 5kg extensión, 3×12. CUAD: rodillo vasto lateral 2 min."
+     "main": "RMR Isométricos + potencia + motor mixto: PT + wall sit 3×30 s · split squat isométrico 3×20 s/lado · saltos horizontales 3×3 → 3 rondas de 3' SkiErg / 3' Air Bike / 3' Remo (Z2 → Z3).",
+     "sub": "Mantener fuerza y chispa sin generar agujetas.",
+     "pre": "Preparación de tendones (PT): rodillo gemelo + tibial 1 min/pierna · isométrico de gemelo empujando contra algo fijo 3×3×5 s (70–80%, dolor ≤3/10) · elevación de tibial 1×30.",
+     "rehab": "AQUILES: heel drops 3×15 (rodilla recta + flexionada). CUELLO: arnés 4 kg flexión/lateral + 3 kg extensión (bajando hacia Bilbao), 3×12. CUAD: rodillo vasto lateral 2 min + clamshells 2×15 + wall sit excéntrico 3×30s."
     },
     {
      "d": "Jue 28",
-     "t": "Comp. Running",
-     "main": "Compromised running 3 rondas: 1 km @4:30 + (Wall Balls 30 / SkiErg 500 / Remo 500 / Lunges 50m), rotando. 90s entre rondas. · sin descanso dentro del bloque · R3' entre bloques",
-     "sub": "Objetivo: que el km siguiente no pase de 4:40",
-     "fc": "Z4–Z5",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+     "t": "Ergómetro",
+     "main": "Miko's corto: EMOM 24 min (6 ciclos) SkiErg / Remo / Air Bike / descanso al objetivo de calorías del test. Después: Wall Balls 3×20 @6kg.",
+     "sub": "Ritmo de carrera en máquinas, sin vaciarte.",
+     "fc": "Z3–Z4",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 29",
      "t": "Bici Z2",
-     "main": "Bici Z2 45 min leyendo. · continuo, sin pausas",
+     "main": "Bici Z2 40 min.",
      "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s. Movilidad 15 min (tarjetas: Restauración nocturna)."
     },
     {
      "d": "Sáb 30",
      "t": "Cluster HYROX",
-     "main": "4 km + 4 estaciones finales (Row 1000 · Farmers 200 · Lunges 100 · WB 100) a ritmo carrera. Lo justo, sin vaciarte. · R3' entre rondas",
-     "sub": "Última sesión dura antes de Bilbao",
+     "main": "4 km + 4 estaciones finales (Remo 1000 · Farmers 200 · Lunges 100 · WB 100) a ritmo carrera. Lo justo, sin vaciarte.",
+     "sub": "★ Sesión clave. Última sesión dura antes de Bilbao.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
      "fc": "Z4",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Dom 31",
      "t": "Carrera",
-     "main": "40 min Z2 suave. · continuo, sin pausas",
+     "main": "35 min Z2 suave + 4×20 s progresivos.",
      "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     }
    ],
-   "nutr": "+50 g CHO perientrino en sesiones duras. Bicarbonato solo en el simulacro. Practica el gel en cada sesión larga.",
-   "rehabNote": "AQUILES: con más carrera de calidad, el isométrico pre-carrera es obligatorio. Heel drops solo 2×/semana en este bloque. CUELLO: mantener cargas, no subir. VOLUMEN: objetivo ~40 km de carrera esta semana. Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior)."
+   "nutr": "+50 g CHO perientrino en sesiones duras. Bicarbonato solo en el simulacro. Practica el gel (min 20 y 40) en cada sesión larga o compromised.",
+   "rehabNote": "AQUILES: con más carrera de calidad, el isométrico pre-carrera es obligatorio. Heel drops 2×/semana en este bloque. CUELLO: mantener cargas. VOLUMEN: objetivo ~32 km de carrera esta semana (el aeróbico extra va en máquinas). Regla del tendón: si la rigidez matutina pasa de 10 min, esta semana NO se sube volumen (se repite el de la anterior). REGLA 72 h: entre la fuerza de pierna del miércoles y la sesión clave del sábado no se mete nada duro de pierna."
   },
   {
    "w": 16,
    "m": 3,
    "dates": "1–7 feb",
-   "label": "Taper → HYROX Bilbao · ~25 km",
+   "label": "Descarga II → HYROX Bilbao (RMR sem 11) · ~25 km",
    "race": {
     "date": "sáb 6 feb",
     "name": "HYROX BILBAO · Individual Open",
@@ -1121,21 +1189,23 @@
     {
      "d": "Mar 2",
      "t": "Umbral+HYROX",
-     "main": "4×4 min @4:25 + Wall Balls 2×20 @6kg. · R2' entre series de carrera · estaciones enlazadas",
+     "main": "4×4 min @4:25 + Wall Balls 2×20 @6kg.",
+     "sub": "★ Sesión clave.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m.",
      "fc": "Z4",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Mié 3",
      "t": "Carrera",
-     "main": "30 min Z2 + 4×20s. · R2' entre series",
+     "main": "30 min Z2 + 4×20s.",
      "fc": "Z2",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
     {
      "d": "Jue 4",
      "t": "Activación",
-     "main": "20 min: 1 km suave + 250m SkiErg + 10 BBJ + 250m Remo + 20 WB. Todo al 60%. · R60\" entre ejercicios",
+     "main": "20 min: 1 km suave + 250m SkiErg + 10 BBJ + 250m Remo + 20 WB. Todo al 60%.",
      "rehab": "AQUILES: isométricos 5×45s. CUELLO: neck CARs. Sin arnés (semana de competición)."
     },
     {
@@ -1148,7 +1218,8 @@
      "d": "Sáb 6",
      "t": "COMPETICIÓN",
      "main": "HYROX BILBAO — INDIVIDUAL OPEN",
-     "sub": "Run 1–4 a 4:30–4:35 aunque te sobre. Estaciones al 90%. Gel min 20 y min 40. Wall Balls en bloques 25-25-20-15-15. Sled push con pausas cortas de 3–5 s, nunca parado largo. Bicarbonato 0,3 g/kg 90 min antes."
+     "sub": "Calentamiento de calidad reducido (2 rondas + 2×100 m Ski y Remo + 3 progresivos). Run 1–4 a 4:30–4:35 aunque te sobre. Estaciones al 90%. Gel min 20 y min 40. Wall Balls en bloques 25-25-20-15-15. Sled push con pausas cortas de 3–5 s, nunca parado largo. Bicarbonato 0,3 g/kg 90 min antes.",
+     "rehab": "AQUILES: isométricos 2×30 s en el calentamiento."
     },
     {
      "d": "Dom 7",
@@ -1191,7 +1262,8 @@
      "t": "Ergómetro",
      "main": "Remo 4×500m race-pace + SkiErg 3×500m race-pace. Descanso completo.",
      "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
-     "fc": "Z4"
+     "fc": "Z4",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Vie 12",
@@ -1238,7 +1310,7 @@
      "d": "Mar 16",
      "t": "Umbral+HYROX",
      "main": "Umbral 5×5 min a ritmo umbral (último test) + SkiErg/Remo 30s on/30s off ×8. · R2' entre series de carrera · estaciones enlazadas",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m. · PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
      "fc": "Z4–Z5",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
@@ -1265,7 +1337,8 @@
      "d": "Sáb 20",
      "t": "COMPETICIÓN",
      "main": "HYBRID LEAGUE — como simulacro de Madrid",
-     "sub": "Ritmo de carrera objetivo de Madrid (4:25–4:30) y estaciones al 90%. Ensayar gel, bicarbonato y relevos. No es día de vaciarse: el objetivo es Madrid."
+     "sub": "Ritmo de carrera objetivo de Madrid (4:25–4:30) y estaciones al 90%. Ensayar gel, bicarbonato y relevos. No es día de vaciarse: el objetivo es Madrid.",
+     "rehab": "AQUILES: isométricos 2×30 s en el calentamiento."
     },
     {
      "d": "Dom 21",
@@ -1295,7 +1368,7 @@
      "t": "Umbral+HYROX",
      "main": "Umbral 5×5 min a ritmo umbral (último test). Directo a intervalos de estación 30s on/30s off × 8 en SkiErg y Remo a ritmo superior al individual. · R2' entre series de carrera · estaciones enlazadas",
      "sub": "En dobles se trabaja más rápido y más corto",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m. · PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
      "fc": "Z4–Z5",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
@@ -1311,7 +1384,8 @@
      "t": "Comp. Running",
      "main": "Compromised running 4 rondas: 1 km @4:30 + 45s WB + 45s Lunges. 90s entre rondas. · sin descanso dentro del bloque · R3' entre bloques",
      "fc": "Z4–Z5",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m."
     },
     {
      "d": "Vie 26",
@@ -1326,14 +1400,16 @@
      "main": "TEST UMBRAL 30 min: tras 15 min Z2, 30 min al máximo sostenible en llano. Tu nuevo ritmo umbral = ritmo medio de los últimos 20 min. Úsalo en todas las sesiones de umbral y tempo hasta el siguiente test. · R5' entre pruebas",
      "sub": "Si el Aquiles está >2/10 ese día, se pospone a la semana siguiente.",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post.",
-     "flag": "TEST"
+     "flag": "TEST",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m."
     },
     {
      "d": "Dom 28",
-     "t": "Carrera",
-     "main": "40 min Z2. · continuo, sin pausas",
+     "t": "Carrera+Erg",
+     "main": "Long Aerobic (RMR): 40 min de carrera Z2 + AMRAP 20 min en Z2: 3' Air Bike / 3' SkiErg / 3' Remo.",
      "fc": "Z2",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post.",
+     "sub": "Sube motor aeróbico sin sumar impacto al Aquiles. Si el tendón protesta: toda la sesión en máquinas."
     }
    ],
    "nutr": "+50 g CHO en sesiones duras. Bicarbonato y gel solo en el simulacro.",
@@ -1356,7 +1432,7 @@
      "t": "Eficiencia",
      "main": "15 min Z2 + 5×1000 m @3:58–4:03/km. Rec. 90 s trote. Después, directo a: SkiErg 500 + BBJ 40m + Wall Balls 30 al 90%.",
      "sub": "Esta semana los intervalos sustituyen al umbral del martes. Solo si el Aquiles está ≤2/10 y la rigidez matutina ≤10 min. Si no, haz la sesión de técnica (8×300 m).",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m. · PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
      "fc": "Z4–Z5",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
@@ -1369,10 +1445,12 @@
     },
     {
      "d": "Jue 4",
-     "t": "Comp. Running",
-     "main": "Compromised running 4 rondas: 1 km @4:30 + 45s WB + 45s Lunges. 90s entre rondas. · sin descanso dentro del bloque · R3' entre bloques",
+     "t": "Umbral Híbrido",
+     "main": "RMR E6MOM en formato dobles: 50 Wall Balls @6kg → E6MOM 36 min (6 rondas): 0–5' Air Bike a umbral + 5–6' 200 m carrera / 18 Wall Balls (alternando). 5 min descanso → 4×1:00 BBJ rápidos, 1 min descanso.",
      "fc": "Z4–Z5",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post.",
+     "sub": "★ Sesión clave. En dobles las estaciones son más cortas y más rápidas: Wall Balls sin pausas.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m."
     },
     {
      "d": "Vie 5",
@@ -1387,7 +1465,8 @@
      "main": "SIMULACRO DOBLES: 8 km + 8 estaciones haciendo cada estación en tramos de 30–45 s trabajo / mismo descanso (simula relevos). Carrera constante a 4:25–4:30.",
      "sub": "Ensayo del reparto con Marchena",
      "fc": "Z4",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m."
     },
     {
      "d": "Dom 7",
@@ -1417,7 +1496,7 @@
      "t": "Umbral+HYROX",
      "main": "Umbral 5×5 min a ritmo umbral (último test). Directo a intervalos de estación 30s on/30s off × 8 en SkiErg y Remo a ritmo superior al individual. · R2' entre series de carrera · estaciones enlazadas",
      "sub": "En dobles se trabaja más rápido y más corto",
-     "pre": "PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m. · PRE-SkiErg: Sit-Up Throw 3×10 @10kg",
      "fc": "Z4–Z5",
      "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
     },
@@ -1433,7 +1512,9 @@
      "t": "Comp. Running",
      "main": "Compromised running 4 rondas: 1 km @4:30 + 45s WB + 45s Lunges. 90s entre rondas. · sin descanso dentro del bloque · R3' entre bloques",
      "fc": "Z4–Z5",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post.",
+     "sub": "Versión corta del Compromised Running Benchmark: que el km no caiga más de 10 s/km respecto al primero.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m."
     },
     {
      "d": "Vie 12",
@@ -1448,7 +1529,8 @@
      "main": "4 km + Sled Push · Sled Pull · Farmers · Lunges en formato relevo. Ritmo carrera. · R3' entre rondas",
      "sub": "Las estaciones más flojas en Valencia",
      "fc": "Z4",
-     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post."
+     "rehab": "AQUILES: isométricos 5×45s antes de correr. CUAD: couch stretch 60s/lado pre + IT band 45s/lado post.",
+     "pre": "CALENTAMIENTO DE CALIDAD (~20'): 3–4 rondas de 1' SkiErg + 1' Air Bike + 1' Remo en Z2 → 3×100 m Remo rápido + 3×100 m SkiErg rápido → 4–6 progresivos de 100 m."
     },
     {
      "d": "Dom 14",
@@ -1482,7 +1564,8 @@
      "d": "Mar 16",
      "t": "Ergómetro",
      "main": "3×2 min race-pace SkiErg + Remo. · R2' entre series",
-     "pre": "PRE-SkiErg: Sit-Up Throw 2×6 @10kg"
+     "pre": "PRE-SkiErg: Sit-Up Throw 2×6 @10kg",
+     "rehab": "AQUILES: isométricos 5×45s. CUAD: rodillo vasto lateral 2 min + pelota en la zona dolorosa 1 min."
     },
     {
      "d": "Mié 17",
@@ -1513,7 +1596,8 @@
      "d": "Dom 21",
      "t": "COMPETICIÓN",
      "main": "HYROX MADRID — DOBLES",
-     "sub": "Lección Valencia: en BBJ y Remo, 90%. Carrera constante 4:25–4:35. Gel min 20 y 40. Bicarbonato 90 min antes."
+     "sub": "Lección Valencia: en BBJ y Remo, 90%. Carrera constante 4:25–4:35. Gel min 20 y 40. Bicarbonato 90 min antes.",
+     "rehab": "AQUILES: isométricos 2×30 s en el calentamiento."
     }
    ],
    "nutr": "Día −2 CHO moderado-alto. Día −1 nada nuevo.",
@@ -1532,14 +1616,14 @@
    "id": 2,
    "label": "M2",
    "sub": "S3–S11",
-   "title": "Base + fuerza individual",
+   "title": "Base + fuerza individual · RMR desde S7",
    "color": "#1D9E75"
   },
   {
    "id": 3,
    "label": "M3",
    "sub": "S12–S16",
-   "title": "Específico Bilbao individual",
+   "title": "Específico Bilbao · RMR",
    "color": "#378ADD"
   },
   {
@@ -1557,5 +1641,63 @@
    "color": "#D4537E"
   }
  ],
- "planTitle": "Bilbao + Madrid"
+ "planTitle": "Bilbao + Madrid",
+ "trackers": [
+  {
+   "id": "aquiles",
+   "label": "Rigidez matutina del Aquiles",
+   "type": "num",
+   "unit": "min",
+   "warnAbove": 10,
+   "warnText": "Esta semana no subas volumen de carrera."
+  }
+ ],
+ "tests": [
+  {
+   "id": "umbral30",
+   "label": "Test 30' · ritmo últimos 20'",
+   "unit": "min/km"
+  },
+  {
+   "id": "cutdown",
+   "label": "Cutdown · último km",
+   "unit": "min/km"
+  },
+  {
+   "id": "karen",
+   "label": "Karen · 150 WB",
+   "unit": "min"
+  },
+  {
+   "id": "maf",
+   "label": "MAF 8 km · ritmo a ≤131",
+   "unit": "min/km"
+  },
+  {
+   "id": "miko",
+   "label": "Miko's Triangle · calorías",
+   "unit": "cal"
+  },
+  {
+   "id": "compromised",
+   "label": "Compromised · km a ritmo",
+   "unit": "km"
+  },
+  {
+   "id": "ski1000",
+   "label": "SkiErg 1000 m",
+   "unit": "min"
+  },
+  {
+   "id": "row1000",
+   "label": "Remo 1000 m",
+   "unit": "min"
+  },
+  {
+   "id": "farmers200",
+   "label": "Farmers 200 m",
+   "unit": "min"
+  }
+ ],
+ "checkinSola": true
 }

@@ -1115,5 +1115,14 @@
       "title": "Ver lo ganado",
       "color": "#D4537E"
     }
+  ],
+  "trackers": [
+    {
+      "id": "talon_rodilla",
+      "label": "¿Molesta el talón o la rodilla?",
+      "type": "si_no",
+      "warnAbove": 0,
+      "warnText": "Este finde, sin saltos: solo fuerza. Díselo a papá y a tu entrenadora."
+    }
   ]
 }
