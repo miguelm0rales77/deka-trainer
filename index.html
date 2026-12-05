@@ -158,7 +158,7 @@ details>summary::-webkit-details-marker{display:none}
 .pre{font-size:.875rem;color:var(--ink);background:var(--beige);border-left:4px solid var(--warn);padding:8px 10px;margin-bottom:10px;line-height:1.45}
 .aviso{border:1.5px solid var(--warn);padding:12px 14px;margin-bottom:12px;font-size:.875rem;line-height:1.5;color:var(--ink);background:transparent}
 .aviso.d{border-color:var(--stop)}
-.aviso .btn2,.aviso .btn3{background:var(--paper)}
+.aviso .btn2,.aviso .btn3:not(.sel){background:var(--paper)}
 .stat3{display:flex;gap:0;padding:12px 0}
 .stat3>div{flex:1;text-align:left;padding-left:12px}
 .stat3>div:first-child{padding-left:0}
@@ -205,7 +205,7 @@ details>summary::-webkit-details-marker{display:none}
 .ses-tap{cursor:pointer;display:flex;flex-direction:column;gap:10px}
 .sdatos{display:flex;justify-content:space-between;align-items:center;font-size:.75rem;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase}
 .sdatos .tp{display:inline-flex;align-items:center;gap:6px}
-.stitle{font-family:var(--fa);font-weight:900;font-size:2.75rem;line-height:.95;letter-spacing:-1.5px;overflow-wrap:anywhere}
+.stitle{font-family:var(--fa);font-weight:900;font-size:2.125rem;line-height:1;letter-spacing:-1px;overflow-wrap:anywhere}
 .ssub{font-family:var(--fn);font-style:italic;font-size:1rem;line-height:1.45;color:var(--ink)}
 .nota{font-family:var(--fh);font-weight:600;font-size:1.375rem;line-height:1.15;color:var(--hand)}
 .flagtest{font-family:var(--fa);font-weight:800;font-size:.75rem;letter-spacing:2px;text-transform:uppercase}
@@ -245,7 +245,7 @@ details>summary::-webkit-details-marker{display:none}
 .det-h .back svg{width:24px;height:24px;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .det-h .dq{font-size:.75rem;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
 .det-b{padding:20px 20px 40px}
-.det-t{font-family:var(--fa);font-weight:900;font-size:3.25rem;line-height:.92;letter-spacing:-2px;overflow-wrap:anywhere}
+.det-t{font-family:var(--fa);font-weight:900;font-size:2.5rem;line-height:.95;letter-spacing:-1.2px;overflow-wrap:anywhere}
 .det-d{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.75rem;letter-spacing:1.6px;color:var(--muted);margin:16px 0 20px;text-transform:uppercase}
 .det-s{font-family:var(--fn);font-style:italic;font-size:1rem;line-height:1.45;padding:14px 16px;background:var(--beige);margin-bottom:18px}
 .det-n{margin:-6px 0 18px}
@@ -5158,8 +5158,10 @@ function bloquesDe(day){
     if(i===0&&trozos.length>1&&x.length<=40&&!/\d/.test(x.replace(/Z\d/g,""))&&x===x.toUpperCase()&&/[A-ZÁÉÍÓÚÑ]/.test(x)&&!/:/.test(x)){ cab={t:x,raw:tr.raw}; return; }
     const m=x.match(/^([^:]{1,40}?):(?!\d)\s*([\s\S]*)$/);
     const b={t:null,tPlan:true,d:x,rest:[],raw:[tr.raw]};
-    if(m&&m[2].trim()){ b.t=m[1].trim(); b.d=m[2].trim(); }
-    else if(m&&!m[2].trim()){ b.t=m[1].trim(); b.d=""; }
+    /* lo de antes de «:» solo es título si no es ya una frase («… progresivos. Nada más: …») */
+    const tit=m&&!/[.!?]\s/.test(m[1]);
+    if(tit&&m[2].trim()){ b.t=m[1].trim(); b.d=m[2].trim(); }
+    else if(tit&&!m[2].trim()){ b.t=m[1].trim(); b.d=""; }
     if(cab){ if(b.t){ b.d=b.t+": "+b.d; } b.t=cab.t; b.raw.unshift(cab.raw); cab=null; }
     cuerpo.push(b);
   });
